@@ -8,9 +8,12 @@ To repozytorium pokazuje, **co** powstało i **jak** pracuję. Celowo nie zawier
 - **Pogoda** w stylu aplikacji z iOS 7: bieżące miejsce z GPS, dodawanie i usuwanie miast, tła zależne od pogody.
 - **Mapy:** wyszukiwanie adresów, trasy samochodem i pieszo, lista zakrętów, komunikaty głosowe po polsku, widok jazdy 3D.
 - **Mapy offline:** pobieranie obszaru po nazwie miejscowości i rysowanie go bez internetu.
+- **Cały Dolny Śląsk bez internetu:** mapa, wyszukiwanie adresów, trasy i prowadzenie, liczone na samym telefonie (dane zajmują mniej niż 200 MB).
+- **Najbliższe wyniki na górze:** wyszukiwanie układa miejsca według odległości od telefonu.
 
-## W trakcie
-- Wyszukiwanie adresów i wyznaczanie tras całkowicie bez internetu (najpierw Dolny Śląsk, potem cała Polska).
+## W planach
+- Cała Polska bez internetu.
+- Kolejne aplikacje potrzebne w telefonie na co dzień.
 
 ## Ograniczenia sprzętu, które kształtują rozwiązania
 - jeden rdzeń A4, 512 MB RAM, ekran 320×480 punktów,
